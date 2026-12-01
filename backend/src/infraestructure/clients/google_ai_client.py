@@ -71,7 +71,7 @@ class GoogleAIClient:
         """Return a shared chat model client."""
         if cls._llm is None:
             cls._llm = ChatGoogleGenerativeAI(
-                model="gemini-2.0-flash",
+                model="gemini-3.8-flash",
                 temperature=0.1,
                 convert_system_message_to_human=True,
                 google_api_key=cls._get_api_key(),

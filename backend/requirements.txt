@@ -12,3 +12,4 @@ pypdf
 pgvector
 psycopg[binary]
 sqlalchemy
+python-dotenv
