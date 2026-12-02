@@ -40,9 +40,6 @@ def create_app() -> FastAPI:
         print(f"Warning: Could not register routes: {str(e)}")
         print("API will be available but some endpoints may not work.")
 
-    # Mount at /api
-    
-
     return  api
 
 
