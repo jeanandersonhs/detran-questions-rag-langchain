@@ -1,6 +1,5 @@
 """Centralized route registration for the API."""
 
-from sys import prefix
 from fastapi import APIRouter
 
 from application.use_cases.query import QueryUseCase
@@ -9,11 +8,10 @@ from presentation.api.routes.query import create_query_router
 
 def create_api_router() -> APIRouter:
     """
-    Create the main API router with all sub-routers included.
+    Create the main API router.
     
     Initializes use cases and registers all route modules 
-    under the /api prefix. This is the single entry point 
-    for route configuration — main.py only needs to call this.
+    under the /api prefix. 
     
     Returns:
         APIRouter with all application routes registered.
